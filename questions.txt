@@ -1,0 +1,12 @@
+What port does HTTPS use by default?|443
+What port does SSH use by default?|22
+What does CIA stand for in information security?|Confidentiality Integrity Availability,Confidentiality, Integrity, Availability
+Which protocol resolves an IP address to a MAC address?|ARP,Address Resolution Protocol
+What port does DNS typically use?|53
+Which layer of the OSI model handles routing and IP addressing?|Network,Network Layer,Layer 3,3
+What Linux command displays the current working directory?|pwd
+Which HTTP status code means "Not Found"?|404
+What protocol is used to dynamically assign IP addresses to devices on a network?|DHCP,Dynamic Host Configuration Protocol
+What port does standard unencrypted HTTP use?|80
+Which Linux command is used to change file permissions?|chmod
+What does VPN stand for?|Virtual Private Network
