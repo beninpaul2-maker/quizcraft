@@ -1,0 +1,52 @@
+{
+  "Networking": [
+    {
+      "text": "What port does HTTPS use by default?",
+      "answer": "443",
+      "choices": ["80", "443", "22", "53"]
+    },
+    {
+      "text": "Which protocol resolves an IP address to a MAC address?",
+      "answer": "ARP",
+      "choices": ["DNS", "DHCP", "ARP", "ICMP"]
+    },
+    {
+      "text": "What port does SSH use by default?",
+      "answer": "22"
+    },
+    {
+      "text": "Which OSI layer handles routing and IP addressing?",
+      "answer": "Network",
+      "choices": ["Data Link", "Network", "Transport", "Session"]
+    },
+    {
+      "text": "What port does DNS typically use?",
+      "answer": "53"
+    }
+  ],
+  "Cybersecurity & Linux": [
+    {
+      "text": "What Linux command displays the current working directory?",
+      "answer": "pwd",
+      "choices": ["ls", "cd", "pwd", "whoami"]
+    },
+    {
+      "text": "Which HTTP status code means 'Not Found'?",
+      "answer": "404",
+      "choices": ["200", "301", "403", "404"]
+    },
+    {
+      "text": "Which Linux command changes file permissions?",
+      "answer": "chmod"
+    },
+    {
+      "text": "In the CIA triad, what does the 'I' stand for?",
+      "answer": "Integrity",
+      "choices": ["Identity", "Integrity", "Inspection", "Isolation"]
+    },
+    {
+      "text": "What does VPN stand for?",
+      "answer": "Virtual Private Network"
+    }
+  ]
+}

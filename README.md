@@ -1,29 +1,19 @@
-# QuizCraft - Terminal Quiz Trainer (Week 1)
+# QuizCraft - Flashcard & Quiz Trainer
 
-A command-line quiz game built in Python that loads questions from a plain text file, shuffles them each round, scores your answers fairly, and reviews mistakes at the end.
+A modular Python terminal quiz trainer built across the SkillMe Python Internship.
 
-## Features
-- Loads questions from `questions.txt` and safely skips blank or malformed lines.
-- Supports case-insensitive matching, whitespace trimming, and multiple accepted answers.
-- Shuffles questions every run and lets you choose how many to answer.
-- Displays final score, percentage, missed questions with correct answers, and a play-again loop.
+## Week 2: Decks, Classes & Saved Progress
+- **Modular structure**: `models.py` (`Question`, `Deck`, `QuizSession`), `storage.py` (JSON load/save & stats), and `main.py` (menu UI).
+- **Multiple decks & question types**: Supports both typed answers and A/B/C/D multiple-choice questions loaded from `decks.json`.
+- **Per-player stats**: Automatically creates and updates `progress.json` to track attempts and best scores per player and per deck.
 
-## How to Run
-Make sure Python 3 is installed, then run:
+### How to Run (Week 2)
+```bash
+python main.py
+```
 
+## Week 1: Terminal Quiz from a Text File
+Run the original single-file quiz with:
 ```bash
 python quiz.py
-```
-
-## How to Add Questions
-Open `questions.txt` and add one entry per line using the format:
-
-```text
-Your question here?|Primary Answer
-```
-
-To allow multiple accepted answers, separate them with commas:
-
-```text
-What port does SSH use?|22,Port 22
 ```
